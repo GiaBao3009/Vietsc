@@ -1,0 +1,110 @@
+<app-site-header />
+
+<main class="private-page">
+
+  <section class="private-hero">
+    <img [src]="heroImage" alt="Phòng tư vấn tài chính cao cấp với ánh sáng tự nhiên" />
+    <div class="hero-scrim"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Khách hàng cá nhân</p>
+      <h1>Quản trị tài sản cá nhân</h1>
+      <p>Thiết kế lộ trình đầu tư riêng cho từng mục tiêu tài chính, từ giao dịch hằng ngày đến bảo toàn tài sản dài
+        hạn.</p>
+      <a href="#pillars">Khám phá dịch vụ</a>
+    </div>
+  </section>
+
+  <section class="pillars-section" id="pillars">
+    <div class="section-shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Dịch vụ chuyên biệt</p>
+          <h2>Lộ trình riêng cho nhà đầu tư cá nhân.</h2>
+        </div>
+        <p>Không bắt đầu bằng sản phẩm. Chúng tôi bắt đầu bằng mục tiêu, thời gian và mức rủi ro mà khách hàng thật sự
+          chấp nhận.</p>
+      </div>
+
+      <div class="pillar-grid">
+        @for (pillar of pillars; track pillar.number) {
+        <article class="pillar-card">
+          <span>{{ pillar.number }}</span>
+          <h3>{{ pillar.title }}</h3>
+          <p>{{ pillar.copy }}</p>
+        </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <p>“Sự giàu có đích thực không chỉ là sự tích lũy, mà là khả năng ra quyết định bình tĩnh qua các chu kỳ thị
+      trường.”</p>
+    <span>VietSC Private Client</span>
+  </section>
+
+  <section class="advisory-section" id="advisory">
+    <div class="section-shell advisory-grid">
+      <div class="advisory-copy">
+        <p class="eyebrow">Cố vấn & quản trị</p>
+        <h2>Ra quyết định bình tĩnh hơn.</h2>
+        <p>Nhà đầu tư cá nhân cần một nơi đủ tin cậy để nhìn danh mục, dòng tiền và rủi ro trong cùng một bức tranh.</p>
+
+        <div class="service-list">
+          @for (service of services; track service.title) {
+          <article>
+            <span class="material-symbols-outlined" aria-hidden="true">{{ service.icon }}</span>
+            <div>
+              <h3>{{ service.title }}</h3>
+              <p>{{ service.copy }}</p>
+            </div>
+          </article>
+          }
+        </div>
+      </div>
+
+      <aside class="performance-card" aria-label="Hiệu suất danh mục mẫu">
+        <div class="performance-head">
+          <span>Hiệu suất danh mục</span>
+          <strong>YTD +12.4%</strong>
+        </div>
+
+        <svg class="performance-chart" viewBox="0 0 640 430" role="img"
+          aria-label="Biểu đồ hiệu suất danh mục từ Q1 đến Q4">
+          <defs>
+            <linearGradient id="privateChartFill" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="#b88c52" stop-opacity="0.22" />
+              <stop offset="62%" stop-color="#b88c52" stop-opacity="0.07" />
+              <stop offset="100%" stop-color="#b88c52" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+
+          <g class="chart-grid">
+            <path d="M40 54H600" />
+            <path d="M40 148H600" />
+            <path d="M40 242H600" />
+            <path d="M40 336H600" />
+            <path d="M40 386H600" />
+          </g>
+
+          <path class="chart-benchmark"
+            d="M40 352L98 338L154 326L210 334L268 308L324 276L380 286L438 246L494 228L552 204L600 194" />
+          <path class="chart-fill"
+            d="M40 334L96 312L154 286L210 302L266 214L324 176L380 206L436 86L494 116L552 34L600 14V386H40Z" />
+          <path class="chart-main"
+            d="M40 334L96 312L154 286L210 302L266 214L324 176L380 206L436 86L494 116L552 34L600 14" />
+
+          <g class="chart-labels">
+            <text x="40" y="418">Q1</text>
+            <text x="222" y="418">Q2</text>
+            <text x="408" y="418">Q3</text>
+            <text x="582" y="418">Q4</text>
+          </g>
+        </svg>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<app-site-footer />

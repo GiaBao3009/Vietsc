@@ -1,0 +1,267 @@
+﻿<app-site-header />
+
+<main>
+  <section #heroSection class="hero-section">
+    <div class="hero-sticky">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal-1">Thành lập năm 1994</p>
+          <h1 class="hero-title reveal-2">
+            Gìn giữ <span>di sản</span> bằng quản trị <span style="color: #002532; font-weight: bold">vốn</span> chuẩn xác.
+          </h1>
+          <p class="hero-body reveal-3">
+            VietSC thiết kế kiến trúc tài chính riêng cho khách hàng giá trị tài sản cao và các đối tác tổ chức trên toàn cầu.
+          </p>
+          <div class="hero-actions reveal-4">
+            <a class="primary-button" href="#securities">Dịch vụ chứng khoán</a>
+            <a class="text-link" href="#analysis">Phân tích & tư vấn</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-line"></div>
+          <div class="hero-mask">
+            <img [src]="heroImage" alt="Trụ sở doanh nghiệp tối giản với tường kính và sàn phản chiếu lúc bình minh" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section #statsSection class="stats-section">
+    <!-- <div class="stats-line top"></div>
+    <div class="stats-line bottom"></div>
+    <div class="stats-grid section-shell">
+      @for (stat of stats; track stat.label; let i = $index) {
+        <div class="stat-card" [style.--delay]="(i * 80) + 'ms'">
+          <div class="stat-value">{{ stat.value }}</div>
+          <div class="stat-label">{{ stat.label }}</div>
+        </div>
+      }
+    </div> -->
+  </section>
+
+  <section #servicesSection class="services-section">
+    <div class="section-shell">
+      <div class="section-heading core-heading">
+        <div>
+          <p class="eyebrow">Phân nhóm khách hàng</p>
+          <h2>Dịch vụ</h2>
+          <p class="section-lead">Tách rõ hai nhóm phục vụ chính để nhà đầu tư chọn đúng lộ trình: giao dịch và danh mục cho cá nhân, tư vấn vốn và thực thi cho tổ chức.</p>
+        </div>
+        <a class="outline-button" href="#footer">Chọn nhóm phù hợp</a>
+      </div>
+
+      <div class="services-wrap audience-wrap">
+        <div class="services-line"></div>
+        <div class="services-grid audience-grid">
+          <article class="service-card audience-card individual" style="--delay: 0ms">
+            <div class="audience-hero">
+              <div>
+                <span class="service-number">01</span>
+                <p class="audience-kicker">Private Client</p>
+              </div>
+              <span class="material-symbols-outlined" aria-hidden="true">person</span>
+            </div>
+            <h3>Khách hàng cá nhân</h3>
+            <p>Giải pháp đầu tư và quản trị danh mục cho từng mục tiêu tài chính, khẩu vị rủi ro và nhịp giao dịch riêng.</p>
+            <div class="audience-metrics">
+              <span>Danh mục</span>
+              <span>Tài sản</span>
+              <span>Khuyến nghị</span>
+            </div>
+            <ul>
+              <li>Giao dịch chứng khoán cơ sở, phái sinh và lưu ký</li>
+              <li>Tư vấn danh mục theo mục tiêu tăng trưởng hoặc bảo toàn vốn</li>
+              <li>Báo cáo thị trường, khuyến nghị và cảnh báo rủi ro định kỳ</li>
+            </ul>
+            <button class="audience-action" type="button" (click)="openPrivateClient($event)">Dành cho cá nhân</button>
+          </article>
+
+          <article class="service-card audience-card institution" style="--delay: 120ms">
+            <div class="audience-hero">
+              <div>
+                <span class="service-number">02</span>
+                <p class="audience-kicker">Institutional Client</p>
+              </div>
+              <span class="material-symbols-outlined" aria-hidden="true">corporate_fare</span>
+            </div>
+            <h3>Khách hàng tổ chức</h3>
+            <p>Năng lực tư vấn và thực thi cho doanh nghiệp, quỹ, định chế tài chính và đối tác cần chuẩn vận hành chuyên sâu.</p>
+            <div class="audience-metrics">
+              <span>IR</span>
+              <span>Cấu trúc vốn</span>
+              <span>Lô lớn</span>
+            </div>
+            <ul>
+              <li>Tư vấn doanh nghiệp, công bố thông tin và quan hệ nhà đầu tư</li>
+              <li>Hỗ trợ cấu trúc vốn, M&A và chiến lược thị trường vốn</li>
+              <li>Giao dịch tổ chức, nghiên cứu chuyên sâu và báo cáo riêng</li>
+            </ul>
+            <button class="audience-action" type="button" (click)="openInstitutionalClient($event)">Dành cho tổ chức</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section #careSection class="care-section">
+    <div class="section-shell care-grid">
+      <div class="care-media">
+        <img [src]="careImage" alt="Văn phòng phẩm cao cấp và vật dụng làm việc trên mặt bàn tối" />
+        <div class="quote-card">
+          <span>"</span>
+          <p>Chính trực là loại tiền tệ không bao giờ mất giá.</p>
+        </div>
+      </div>
+
+      <div class="care-copy">
+        <h2>Chuẩn mực chăm sóc <br />của VietSC</h2>
+        <p>
+          Trong một kỷ nguyên biến động tần suất cao, chúng tôi ưu tiên sự ổn định dài hạn. Phương pháp luận dựa trên phân tích nền tảng, được kiểm chứng bằng kỷ luật ủy thác và trách nhiệm bảo toàn tài sản.
+        </p>
+        <ul class="care-list">
+          <li><span class="material-symbols-outlined">verified</span><div><strong>Minh bạch tuyệt đối</strong><small>Báo cáo theo thời gian thực và kết nối trực tiếp với đội ngũ cố vấn phụ trách.</small></div></li>
+          <li><span class="material-symbols-outlined">security</span><div><strong>Kiểm soát rủi ro vững chắc</strong><small>Mô hình stress-test độc quyền trên nhiều kịch bản thị trường và địa chính trị.</small></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div #marketFlowZone class="market-flow-zone">
+    <div class="ambient-ribbon" aria-hidden="true">
+      <svg viewBox="0 0 1600 560" preserveAspectRatio="none" focusable="false">
+        <path class="ribbon-main" d="M-120 322C60 190 218 176 384 286C574 412 710 408 898 264C1082 124 1244 126 1428 256C1514 316 1582 334 1710 286" />
+        <path class="ribbon-soft ribbon-soft-a" d="M-100 370C96 250 254 254 420 342C596 436 744 358 910 236C1070 118 1240 164 1390 284C1498 370 1586 394 1710 334" />
+        <path class="ribbon-soft ribbon-soft-b" d="M-140 238C48 148 206 164 376 248C558 338 700 318 864 206C1038 86 1208 100 1396 218C1522 296 1598 290 1714 230" />
+        <path class="ribbon-thread ribbon-thread-a" d="M186 296C260 246 326 246 394 288C470 336 536 336 612 286" />
+        <path class="ribbon-thread ribbon-thread-b" d="M1080 214C1160 174 1232 184 1302 232C1368 278 1432 284 1504 246" />
+      </svg>
+    </div>
+
+    <section #securitiesSection class="vsc-section securities-section" id="securities">
+      <div class="section-shell securities-shell">
+        <div class="feature-heading securities-heading">
+          <p class="eyebrow">Dịch vụ chứng khoán</p>
+          <h2>Chứng Khoán</h2>
+          <p>Các nghiệp vụ cốt lõi được tổ chức thành một luồng rõ ràng: tiền, giao dịch và biểu phí.</p>
+        </div>
+
+        <div class="securities-showcase">
+          <div class="securities-tape" aria-hidden="true">
+            <svg viewBox="0 0 1040 180" preserveAspectRatio="none" focusable="false">
+              <path class="tape-grid" d="M0 148H1040M0 106H1040M0 64H1040M0 22H1040" />
+              <g class="tape-bars"><path d="M68 150V118" /><path d="M156 150V96" /><path d="M244 150V112" /><path d="M332 150V74" /><path d="M420 150V88" /><path d="M508 150V54" /><path d="M596 150V82" /><path d="M684 150V42" /><path d="M772 150V70" /><path d="M860 150V58" /><path d="M948 150V94" /></g>
+              <path class="tape-glow" d="M0 122L96 92L188 108L278 58L374 76L468 40L558 70L648 28L744 62L842 44L944 82L1040 50" />
+              <path class="tape-line" d="M0 122L96 92L188 108L278 58L374 76L468 40L558 70L648 28L744 62L842 44L944 82L1040 50" />
+            </svg>
+          </div>
+          <div class="securities-panel">
+            <span>Dòng nghiệp vụ</span>
+            <h3>Một điểm chạm cho toàn bộ hành trình giao dịch.</h3>
+            <p>VSC tập trung giảm ma sát vận hành để nhà đầu tư xử lý dòng tiền, đặt lệnh và kiểm soát chi phí nhanh hơn.</p>
+            <div class="securities-signal" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="securities-grid">
+            <article class="security-card red"><span class="service-index">01</span><span class="material-symbols-outlined">payments</span><h3>Nộp/Rút tiền GDCK</h3><p>Nộp, rút, chuyển tiền nhanh chóng, đơn giản và tiện lợi qua các ngân hàng kết nối điện tử với VSC.</p><a href="#footer">Xem thêm</a></article>
+            <article class="security-card green"><span class="service-index">02</span><span class="material-symbols-outlined">monitoring</span><h3>Giao dịch chứng khoán</h3><p>Hệ thống giao dịch trực tuyến chủ động, đầy đủ tính năng, tốc độ xử lý nhanh, chính xác và bảo mật.</p><a href="#footer">Xem thêm</a></article>
+            <article class="security-card blue"><span class="service-index">03</span><span class="material-symbols-outlined">receipt_long</span><h3>Biểu phí Dịch vụ</h3><p>Cung cấp dịch vụ tài chính toàn diện, tối ưu và linh hoạt để đáp ứng nhu cầu từng nhà đầu tư.</p><a href="#footer">Xem thêm</a></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <section #analysisSection class="vsc-section analysis-section" id="analysis">
+    <div class="section-shell analysis-shell">
+      <div class="analysis-heading">
+        <p class="eyebrow">Trung tâm nghiên cứu</p>
+        <h2>Phân Tích & Tư Vấn</h2>
+        <p>Góc nhìn thị trường được cô đọng thành tín hiệu rõ ràng cho từng nhóm nhà đầu tư.</p>
+      </div>
+
+      <div class="analysis-showcase">
+        <div class="analysis-brief">
+          <span class="brief-kicker">Bản tin chiến lược</span>
+          <h3>Từ dữ liệu thị trường đến quyết định đầu tư có kỷ luật.</h3>
+          <p>Đội ngũ VSC theo dõi cổ phiếu, tài chính, ngân hàng và vĩ mô để biến biến động hằng ngày thành luận điểm hành động.</p>
+          <div class="analysis-metrics"><div><strong>04</strong><span>nhóm nghiên cứu</span></div><div><strong>24h</strong><span>cập nhật tín hiệu</span></div><div><strong>360°</strong><span>góc nhìn rủi ro</span></div></div>
+        </div>
+        <div class="analysis-tabs">
+          <a class="active" href="#"><span class="material-symbols-outlined">dashboard</span><strong>Toàn cảnh</strong><small>Tổng hợp tín hiệu</small></a>
+          <a href="#"><span class="material-symbols-outlined">candlestick_chart</span><strong>Cổ Phiếu</strong><small>Định giá & kỹ thuật</small></a>
+          <a href="#"><span class="material-symbols-outlined">account_balance_wallet</span><strong>Tài Chính</strong><small>Dòng tiền & lãi suất</small></a>
+          <a href="#"><span class="material-symbols-outlined">account_balance</span><strong>Ngân Hàng</strong><small>Tín dụng & biên lãi</small></a>
+          <a href="#"><span class="material-symbols-outlined">public</span><strong>Vĩ Mô</strong><small>Chu kỳ & chính sách</small></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section #clientsSection class="vsc-section clients-section">
+    <div class="section-shell clients-shell">
+      <div class="clients-heading">
+        <p class="eyebrow">Đối tác tiêu biểu</p>
+        <h2>Khách Hàng Tiêu Biểu</h2>
+        <p>Những thương hiệu Việt Nam đồng hành cùng VSC trong các nhu cầu giao dịch, tư vấn và dịch vụ chứng khoán.</p>
+      </div>
+
+      <div class="client-logos" aria-label="Danh sách khách hàng tiêu biểu">
+        <div class="client-track">
+          @for (set of [0, 1, 2, 3]; track set) {
+            <div class="client-set" [attr.aria-hidden]="set > 0 ? 'true' : null">
+              <div class="client-logo sabeco"><span>SABECO</span><small>Hàng tiêu dùng</small></div>
+              <div class="client-logo vneco"><span>VNECO 4</span><small>Hạ tầng năng lượng</small></div>
+              <div class="client-logo nasu"><span>NASU</span><small>Nông nghiệp</small></div>
+              <div class="client-logo baca"><span>BAC A BANK</span><small>Tài chính ngân hàng</small></div>
+              <div class="client-logo sabeco"><span>SABECO</span><small>Doanh nghiệp niêm yết</small></div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section consultation-section" id="consultation">
+    <div class="section-shell contact-grid consultation-grid">
+      <div class="contact-copy consultation-copy">
+        <p class="eyebrow">Kết nối cố vấn</p>
+        <h2>Bắt đầu một buổi tư vấn</h2>
+        <p>Kết nối với các đối tác cấp cao của chúng tôi để trao đổi nhu cầu riêng trong một môi trường bảo mật và chuyên nghiệp.</p>
+
+        <div class="contact-list consultation-list">
+          <div class="contact-item">
+            <div><span class="material-symbols-outlined">location_on</span></div>
+            <span>Khu Grand Central, Tòa II, Singapore</span>
+          </div>
+          <div class="contact-item">
+            <div><span class="material-symbols-outlined">mail</span></div>
+            <span>advisor@vietsc-premium.com</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="consult-form consultation-form">
+        <label>
+          Họ và tên
+          <input type="text" value="Nguyễn Minh Anh" />
+        </label>
+        <label>
+          Email tổ chức
+          <input type="email" value="m.anh@doanhnghiep.com" />
+        </label>
+        <label>
+          Lĩnh vực quan tâm
+          <select>
+            <option>Quản lý tài sản tư nhân</option>
+            <option>Tư vấn chiến lược</option>
+            <option>Giao dịch chứng khoán</option>
+          </select>
+        </label>
+        <button type="button">Gửi yêu cầu <span class="material-symbols-outlined">arrow_forward</span></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<app-site-footer #footerSection />

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VietSC Premium Financial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Eb+Garamond:wght@400;500;700&amp;family=Hanken+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"primary-container": "#013c4e", "on-error-container": "#93000a", "inverse-surface": "#2f3131", "surface-container-highest": "#e2e2e2", "surface-container-high": "#e8e8e8", "secondary-fixed": "#ffddb7", error: "#ba1a1a", "on-secondary": "#ffffff", "surface-bright": "#f9f9f9", "on-secondary-fixed": "#2a1700", outline: "#71787c", "inverse-primary": "#9fcde3", "secondary-fixed-dim": "#ffb95c", "on-secondary-fixed-variant": "#653e00", "on-surface": "#1a1c1c", "on-tertiary-container": "#c89668", "on-primary-fixed": "#001f2a", "primary-fixed": "#bce9ff", "tertiary-fixed": "#ffdcbf", "surface-container": "#eeeeee", "surface-container-low": "#f4f3f3", "outline-variant": "#c1c7cc", "inverse-on-surface": "#f1f1f1", "tertiary-container": "#512f09", primary: "#002532", "on-primary-container": "#79a6bc", "surface-variant": "#e2e2e2", "surface-dim": "#dadada", "on-primary": "#ffffff", "on-error": "#ffffff", "on-tertiary-fixed": "#2d1600", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "tertiary-fixed-dim": "#f2bc8b", "on-tertiary": "#ffffff", "on-surface-variant": "#41484c", surface: "#f9f9f9", "primary-fixed-dim": "#9fcde3", tertiary: "#361b00", "on-primary-fixed-variant": "#1a4c5f", background: "#f9f9f9", "surface-tint": "#366477", "on-tertiary-fixed-variant": "#633e18", secondary: "#855400", "secondary-container": "#ffa504", "on-background": "#1a1c1c", "on-secondary-container": "#684100"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"margin-desktop": "80px", "section-gap": "120px", "margin-mobile": "20px", unit: "4px", gutter: "24px"}, fontFamily: {"label-md": ["Hanken Grotesk"], "label-sm": ["Hanken Grotesk"], "display-lg-mobile": ["EB Garamond"], "display-lg": ["EB Garamond"], "headline-sm": ["EB Garamond"], "body-lg": ["Hanken Grotesk"], "headline-md": ["EB Garamond"], "body-md": ["Hanken Grotesk"], headline: ["Eb Garamond"], display: ["Eb Garamond"], body: ["Hanken Grotesk"], label: ["Hanken Grotesk"]}, fontSize: {"label-md": ["14px", {lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600"}], "label-sm": ["12px", {lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500"}], "display-lg-mobile": ["36px", {lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "400"}], "display-lg": ["48px", {lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "400"}], "headline-sm": ["24px", {lineHeight: "32px", fontWeight: "500"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], "headline-md": ["32px", {lineHeight: "40px", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}]}}}};</script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 37, 50, 0.1);
+        }
+        .deep-sea-bg { background-color: theme('colors.primary'); color: theme('colors.on-primary'); }
+        .animated-line {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: dash 5s linear forwards infinite;
+        }
+        @keyframes dash {
+            to { stroke-dashoffset: 0; }
+        }
+        .bento-hover:hover { box-shadow: inset 0 0 0 1px theme('colors.secondary-container'); background-color: theme('colors.surface-container-lowest'); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="antialiased font-body-md overflow-x-hidden selection:bg-secondary-container selection:text-primary">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-background text-primary dark:text-primary-fixed font-label-md text-label-md uppercase tracking-widest w-full top-0 sticky border-b border-primary/10 flat no shadows z-50">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+<div class="font-headline-md text-headline-md font-medium tracking-tighter text-primary dark:text-primary-fixed">
+                VietSC Premium
+            </div>
+<div class="hidden md:flex space-x-8">
+<!-- Using none active as this is home, but applying active style to 'Portfolio' if forced. We'll leave them inactive for a neutral home state, or make Portfolio active as default. -->
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 cursor-pointer transition-all duration-200" href="#">Portfolio</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 cursor-pointer transition-all duration-200" href="#">Insights</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 cursor-pointer transition-all duration-200" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 transition-opacity duration-300 cursor-pointer transition-all duration-200" href="#">Advisory</a>
+</div>
+<div class="flex items-center space-x-6">
+<span class="material-symbols-outlined hover:opacity-80 transition-opacity duration-300 cursor-pointer text-[20px]" style="font-variation-settings: 'FILL' 0;">language</span>
+<span class="material-symbols-outlined hover:opacity-80 transition-opacity duration-300 cursor-pointer text-[20px]" style="font-variation-settings: 'FILL' 0;">account_circle</span>
+<button class="hidden md:inline-block bg-secondary-container text-primary px-6 py-2 uppercase tracking-widest font-label-sm hover:opacity-90 transition-opacity">Inquire</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop pt-20 pb-section-gap grid grid-cols-1 md:grid-cols-12 gap-gutter items-center min-h-[819px]">
+<div class="col-span-1 md:col-span-6 pr-0 md:pr-12">
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary mb-8 leading-tight">
+                    The Art of <br/><span class="italic text-secondary">Informed Calm</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-md">
+                    Institutional-grade wealth management delivered with unparalleled precision and clarity.
+                </p>
+<div class="mb-12 relative w-full h-16">
+<svg class="absolute inset-0" height="100%" preserveaspectratio="none" viewbox="0 0 500 50" width="100%">
+<path class="text-primary opacity-30" d="M0,25 C100,25 150,5 250,25 C350,45 400,25 500,25" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<path class="text-primary animated-line" d="M0,25 C100,25 150,5 250,25 C350,45 400,25 500,25" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+</div>
+<button class="bg-secondary-container text-primary px-8 py-3 uppercase tracking-widest font-label-md hover:bg-primary hover:text-white transition-colors duration-300">
+                    Explore Strategy
+                </button>
+</div>
+<div class="col-span-1 md:col-span-6 h-[500px] relative rounded-tl-[120px] rounded-br-[120px] mt-12 md:mt-0">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant amber. The mood is serene yet technologically advanced." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOQfW411DQDOKwaLRSs7MReN_uFUvwRoRcOYC9u9knxPOS_CaVrI9GDkU6EI29Olf8PcveNWMjmZZjYK0ysrmoyWA-SB03XCTtkHfo1-_t_hL3xalOyoViGYIBHRs1to2kqISyfJMUwTFRylyBVP4o_o9hJY2KDbPyfa_-pBvPWD2B-Kan3Xo9DLnRCEhxLyEXYrb4cDC1ym61Y-pM0d9J6USAXrkvhtj5xTN90BurpqP7_RDKy5eLjO97mqvH7uoG407WLuIugWUY')"></div>
+<div class="absolute glass-panel p-8 flex flex-col justify-between w-[55%] bottom-[-20px] right-[-20px]" style="background: rgba(255, 255, 255, 0.45); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.08);">
+<div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Global Equities Portfolio</div>
+<div class="font-headline-md text-headline-md text-primary">USD 24.5M</div>
+<div class="font-body-md text-body-md text-secondary mt-1">+1.24% Today</div>
+</div>
+<div class="border-t border-primary/20 pt-4 mt-auto">
+<div class="flex justify-between items-center text-primary/70 font-label-sm">
+<span class="">VSC-EQ</span>
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Horizon Line Stats -->
+<section class="bg-surface-container-highest py-8 border-y border-primary/10">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center divide-y md:divide-y-0 md:divide-x divide-primary/20">
+<div class="py-4 md:py-0 px-8 text-center flex-1">
+<div class="font-headline-md text-headline-md text-primary">$42B+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant mt-1">Assets Advised</div>
+</div>
+<div class="py-4 md:py-0 px-8 text-center flex-1">
+<div class="font-headline-md text-headline-md text-primary">35</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant mt-1">Global Markets</div>
+</div>
+<div class="py-4 md:py-0 px-8 text-center flex-1">
+<div class="font-headline-md text-headline-md text-primary">1998</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant mt-1">Established</div>
+</div>
+</div>
+</section>
+<!-- Quiet Bento Services -->
+<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Advisory Verticals</h2>
+<div class="w-12 h-px bg-secondary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<!-- Bento Item 1 -->
+<div class="bg-surface p-12 border border-primary/10 bento-hover group relative overflow-hidden md:col-span-2">
+<span class="material-symbols-outlined text-primary text-[32px] mb-8 font-light" style="font-variation-settings: 'wght' 200;">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Institutional Advisory</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Bespoke portfolio construction and risk management strategies for endowments, foundations, and sovereign entities.</p>
+<div class="absolute bottom-12 right-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-secondary">arrow_forward</span>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="bg-surface p-12 border border-primary/10 bento-hover group relative overflow-hidden md:col-span-1">
+<span class="material-symbols-outlined text-primary text-[32px] mb-8 font-light" style="font-variation-settings: 'wght' 200;">diamond</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Private Wealth</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Generational wealth structuring and exclusive access to private markets.</p>
+<div class="absolute bottom-12 right-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-secondary">arrow_forward</span>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="bg-surface p-12 border border-primary/10 bento-hover group relative overflow-hidden md:col-span-1">
+<span class="material-symbols-outlined text-primary text-[32px] mb-8 font-light" style="font-variation-settings: 'wght' 200;">pie_chart</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Alternative Assets</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Curated exposure to private equity, real estate, and sophisticated hedge strategies.</p>
+<div class="absolute bottom-12 right-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-secondary">arrow_forward</span>
+</div>
+</div>
+<!-- Bento Item 4 -->
+<div class="bg-surface p-12 border border-primary/10 bento-hover group relative overflow-hidden md:col-span-2">
+<span class="material-symbols-outlined text-primary text-[32px] mb-8 font-light" style="font-variation-settings: 'wght' 200;">monitoring</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Market Intelligence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Proprietary macro research and tactical asset allocation insights delivered directly to your secure terminal.</p>
+<div class="absolute bottom-12 right-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-secondary">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Deep Sea Value Prop -->
+<section class="bg-primary-container py-section-gap relative overflow-hidden">
+<div class="absolute right-0 top-0 w-1/2 h-full hidden md:block opacity-30">
+<div class="w-full h-full bg-cover bg-center mix-blend-screen" data-alt="A sophisticated abstract 3D wireframe network resembling global capital flows, rendered in thin, precise golden lines against a deep teal void. The lighting is subtle, highlighting intersecting nodes with a soft glow, evoking high-end financial technology and interconnected global markets." style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLsbF4Doil1ebzMsaTbaGUFhg80abGLCwezvxR0xJFDla2qKauKCpqdR16QAPNfmL9xw4T7OzprSpZQR7Li-mLiv56TohQcVvA5MKIIbZNF7KHPk-vnGyc7-HCfN6LHXGGT9AHFOqrkmKSIi6N5UsZgQwkhd_ZWqDkM0bLUmuxgfEXhL6Nv3DjOlOAp3YvYBerWiibpHaq2XVdPQbiDg06Qe54cWcBdU3qAU6qC9r37Vxp3rYoi782c0ezf1')"></div>
+</div>
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop relative z-10 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-white mb-8 antialiased">Clarity in Complexity</h2>
+<p class="font-body-lg text-body-lg mb-12 max-w-lg text-white">In an increasingly volatile global landscape, we provide the steady hand and deep analytical rigor required to preserve and grow capital. Our approach is purely objective, driven by data and tempered by decades of cycle experience.</p>
+<ul class="space-y-6">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-4 mt-1">check</span>
+<span class="font-body-md text-body-md text-white">Absolute Transparency</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-4 mt-1">check</span>
+<span class="font-body-md text-body-md text-white">Real-time Portfolio Tracking</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-4 mt-1">check</span>
+<span class="font-body-md text-body-md text-white">Institutional Risk Control</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Boutique Consultation Form -->
+<section class="max-w-[800px] mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Request a Consultation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Confidential discussions for qualifying principals and institutions.</p>
+</div>
+<form class="space-y-12">
+<div class="relative">
+<input class="peer w-full bg-transparent border-0 border-b focus:border-secondary focus:ring-0 px-0 py-2 font-body-lg text-primary placeholder-transparent transition-colors border-b-2 border-primary/40" id="name" placeholder="Name" required="" type="text"/>
+<label class="absolute left-0 -top-6 text-label-sm uppercase tracking-widest peer-placeholder-shown:text-body-lg peer-placeholder-shown:top-2 peer-placeholder-shown:text-primary/40 peer-focus:-top-6 peer-focus:text-label-sm peer-focus:text-secondary transition-all text-primary/80" for="name">Full Name or Institution</label>
+</div>
+<div class="relative">
+<input class="peer w-full bg-transparent border-0 border-b focus:border-secondary focus:ring-0 px-0 py-2 font-body-lg text-primary placeholder-transparent transition-colors border-b-2 border-primary/40" id="email" placeholder="Email" required="" type="email"/>
+<label class="absolute left-0 -top-6 text-label-sm uppercase tracking-widest peer-placeholder-shown:text-body-lg peer-placeholder-shown:top-2 peer-placeholder-shown:text-primary/40 peer-focus:-top-6 peer-focus:text-label-sm peer-focus:text-secondary transition-all text-primary/80" for="email">Official Email Address</label>
+</div>
+<div class="relative">
+<select class="peer w-full bg-transparent border-0 border-b focus:border-secondary focus:ring-0 px-0 py-2 font-body-lg text-primary text-opacity-100 appearance-none transition-colors border-b-2 border-primary/40" id="interest">
+<option class="text-primary/40" disabled="" selected="" value="">Select Area of Interest</option>
+<option value="institutional">Institutional Advisory</option>
+<option value="private">Private Wealth Management</option>
+<option value="alternatives">Alternative Investments</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-3 text-primary/40 pointer-events-none">expand_more</span>
+<label class="absolute left-0 -top-6 text-label-sm uppercase tracking-widest text-primary/80" for="interest">Area of Interest</label>
+</div>
+<div class="pt-8 text-center">
+<button class="bg-secondary-container text-primary px-12 py-4 uppercase tracking-widest font-label-md hover:bg-primary hover:text-white transition-colors duration-300 w-full md:w-auto font-medium" type="submit">
+                        Submit Inquiry
+                    </button>
+</div>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-primary text-primary dark:text-primary-fixed-dim font-body-md text-body-md w-full mt-section-gap border-t border-primary/10 flat no shadows flex flex-col space-y-4 max-w-[1200px] mx-auto px-margin-desktop py-20 grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-4 mb-8">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-on-primary-container">
+                VietSC Premium
+            </div>
+</div>
+<div class="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8">
+<a class="text-on-surface-variant dark:text-on-primary-container/70 hover:text-primary dark:hover:text-on-primary-container transition-colors hover:text-secondary duration-200" href="#">Strategic Equities</a>
+<a class="text-on-surface-variant dark:text-on-primary-container/70 hover:text-primary dark:hover:text-on-primary-container transition-colors hover:text-secondary duration-200" href="#">Fixed Income</a>
+<a class="text-on-surface-variant dark:text-on-primary-container/70 hover:text-primary dark:hover:text-on-primary-container transition-colors hover:text-secondary duration-200" href="#">Private Wealth</a>
+<a class="text-on-surface-variant dark:text-on-primary-container/70 hover:text-primary dark:hover:text-on-primary-container transition-colors hover:text-secondary duration-200" href="#">Regulatory Disclosure</a>
+<a class="text-on-surface-variant dark:text-on-primary-container/70 hover:text-primary dark:hover:text-on-primary-container transition-colors hover:text-secondary duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-primary-container/70 hover:text-primary dark:hover:text-on-primary-container transition-colors hover:text-secondary duration-200" href="#">Contact</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-12 pt-8 border-t border-primary/10 text-label-sm text-on-surface-variant uppercase tracking-widest">
+            © 2024 VietSC Premium Financial. All rights reserved. Member of Institutional Global Advisory.
+        </div>
+</footer>
+</body></html>

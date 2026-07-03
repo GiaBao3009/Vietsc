@@ -1,0 +1,134 @@
+<app-site-header />
+
+<main class="institution-page">
+  <section class="institution-hero">
+    <img [src]="heroImage" alt="Màn hình dữ liệu tài chính trong phòng họp doanh nghiệp" />
+    <div class="hero-scrim"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Khách hàng tổ chức</p>
+      <h1>Nền tảng tư vấn vốn cho doanh nghiệp, quỹ và định chế.</h1>
+      <p>
+        Kết nối chiến lược vốn, quan hệ nhà đầu tư và giao dịch tổ chức trong một luồng xử lý rõ ràng,
+        bảo mật và có người phụ trách xuyên suốt.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary-action" href="#institution-grid">Xem năng lực</a>
+        <a class="secondary-action" href="#institution-network">Cấu trúc dịch vụ</a>
+      </div>
+
+      <div class="hero-metrics" aria-label="Chỉ số dịch vụ tổ chức">
+        <div>
+          <span>IR</span>
+          <p>Quan hệ nhà đầu tư</p>
+        </div>
+        <div>
+          <span>24h</span>
+          <p>Cập nhật tiến độ</p>
+        </div>
+        <div>
+          <span>360°</span>
+          <p>Góc nhìn vốn</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="institution-network" id="institution-network">
+    <div class="section-shell">
+      <div class="network-head">
+        <div>
+          <p class="eyebrow">Cấu trúc năng lực</p>
+          <h2>Một bản đồ rõ cho các quyết định cấp tổ chức.</h2>
+        </div>
+        <p>
+          Các nhóm việc được gom theo mục tiêu vận hành thực tế: cổ đông, vốn, giao dịch và dữ liệu.
+          Nhìn vào là biết đầu việc nằm ở đâu, ai phụ trách và đầu ra cần nhận là gì.
+        </p>
+      </div>
+
+      <div class="network-board">
+        @for (tile of networkTiles; track tile.title; let idx = $index) {
+          <article>
+            <span>0{{ idx + 1 }}</span>
+            <span class="material-symbols-outlined" aria-hidden="true">{{ tile.icon }}</span>
+            <h3>{{ tile.title }}</h3>
+            <p>{{ tile.meta }}</p>
+            <strong>{{ tile.status }}</strong>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="advisory-section" id="institution-grid">
+    <div class="section-shell advisory-grid">
+      <div class="advisory-copy">
+        <p class="eyebrow">Bento năng lực</p>
+        <h2>Không chỉ tư vấn, mà là một bàn điều phối.</h2>
+        <p>Từng mảng có nhiệm vụ riêng nhưng nằm trong cùng một hệ thống báo cáo, để doanh nghiệp và quỹ không phải ghép thông tin từ nhiều đầu mối rời rạc.</p>
+
+        <div class="service-list">
+          @for (item of capabilities; track item.number) {
+            <article>
+              <span class="material-symbols-outlined" aria-hidden="true">{{ item.icon }}</span>
+              <div>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.copy }}</p>
+              </div>
+            </article>
+          }
+        </div>
+      </div>
+
+      <aside class="performance-card" aria-label="Bảng tóm tắt năng lực tổ chức">
+        <div class="performance-head">
+          <span>Institutional desk</span>
+          <strong>Live</strong>
+        </div>
+        <div class="brief-chart">
+          <svg viewBox="0 0 420 188" role="img" aria-label="Đường tín hiệu thị trường vốn">
+            <defs>
+              <linearGradient id="institutionChartFill" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#b88c52" stop-opacity="0.22" />
+                <stop offset="100%" stop-color="#b88c52" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <path class="grid" d="M18 36H402M18 82H402M18 128H402M18 170H402" />
+            <path class="fill" d="M18 142L72 128L126 136L180 92L234 76L288 42L342 66L402 28V170H18Z" />
+            <path class="line" d="M18 142L72 128L126 136L180 92L234 76L288 42L342 66L402 28" />
+          </svg>
+        </div>
+        <div class="brief-list">
+          <div><span>Mandate</span><strong>Capital strategy</strong></div>
+          <div><span>Coverage</span><strong>IR / M&A / Block trade</strong></div>
+          <div><span>Output</span><strong>Briefing pack</strong></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="institution-flow">
+    <div class="section-shell flow-strip">
+      @for (step of flow; track step.value) {
+        <article>
+          <span>{{ step.value }}</span>
+          <strong>{{ step.label }}</strong>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="institution-cta">
+    <div class="section-shell cta-panel">
+      <div>
+        <p class="eyebrow">Briefing bảo mật</p>
+        <h2>Bắt đầu bằng một phiên trao đổi kín.</h2>
+      </div>
+      <a href="#footer">Yêu cầu briefing</a>
+    </div>
+  </section>
+</main>
+
+<app-site-footer />

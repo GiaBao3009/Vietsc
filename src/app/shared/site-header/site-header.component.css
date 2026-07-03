@@ -1,0 +1,135 @@
+:host {
+  display: block;
+}
+
+:host .site-topbar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  width: 100%;
+  border-bottom: 1px solid rgb(0 37 50 / 0.1);
+  background: rgb(255 255 255 / 0.94);
+  backdrop-filter: blur(16px);
+}
+
+:host .site-nav-shell {
+  display: grid;
+  width: min(1280px, calc(100% - 64px));
+  height: 72px;
+  margin: 0 auto;
+  grid-template-columns: minmax(300px, 1fr) auto minmax(300px, 1fr);
+  align-items: center;
+  gap: 32px;
+}
+
+:host .site-brand {
+  color: #002532;
+  font-family: Cambria, "Times New Roman", serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+}
+
+:host .site-nav-links,
+:host .site-nav-actions {
+  display: flex;
+  align-items: center;
+}
+
+:host .site-nav-links {
+  height: 100%;
+  justify-content: center;
+  gap: 40px;
+}
+
+:host .site-nav-actions {
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+:host .site-nav-links a,
+:host .site-nav-cta {
+  color: #2f383c;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+:host .site-nav-links a {
+  position: relative;
+  display: inline-flex;
+  height: 100%;
+  align-items: center;
+}
+
+:host .site-nav-links a.active,
+:host .site-nav-links a:hover {
+  color: #855400;
+}
+
+:host .site-nav-links a.active::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 17px;
+  left: 0;
+  height: 1px;
+  background: #855400;
+}
+
+:host .site-nav-actions button {
+  display: grid;
+  width: 32px;
+  height: 36px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #002532;
+  cursor: pointer;
+  font-size: 25px;
+  line-height: 1;
+}
+
+:host .site-nav-cta {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #855400;
+  background: #855400;
+  color: #fff;
+  padding: 0 22px;
+}
+
+:host .site-nav-cta:hover {
+  border-color: #002532;
+  background: #002532;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  :host .site-nav-shell {
+    grid-template-columns: 1fr auto;
+  }
+
+  :host .site-nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 620px) {
+  :host .site-nav-shell {
+    width: min(100% - 32px, 1280px);
+  }
+
+  :host .site-brand {
+    font-size: 24px;
+  }
+
+  :host .site-nav-actions button {
+    display: none;
+  }
+}
