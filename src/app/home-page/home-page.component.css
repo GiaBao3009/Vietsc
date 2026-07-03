@@ -175,7 +175,7 @@
   width: fit-content !important;
   align-items: center !important;
   align-self: flex-end !important;
-  margin: 0 0 40px auto !important;
+  margin: auto 0 0 auto !important;
   border: 0 !important;
   border-bottom: 1px solid var(--audience-accent, #855400) !important;
   background: transparent !important;
@@ -307,7 +307,8 @@
 :host .services-section .audience-card:first-child,
 :host .services-section .audience-card:last-child {
   position: relative !important;
-  display: block !important;
+  display: flex !important;
+  flex-direction: column !important;
   min-height: 288px !important;
   border: 0 !important;
   background: #fff !important;
