@@ -1,0 +1,19 @@
+# Dependency directories
+/node_modules
+
+# Angular build and cache directories
+/.angular
+/dist
+
+# IDEs and editors
+/.idea
+/.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# System files
+.DS_Store
+Thumbs.db
